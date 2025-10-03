@@ -1,11 +1,11 @@
-package task2;
+package task3;
 
-public class subtask2 {
+public class subtask3 {
  
  private int[] arr ;
     private int count ;
     
-    public subtask2(int index){
+    public subtask3(int index){
         arr = new int[index];
     }
 
